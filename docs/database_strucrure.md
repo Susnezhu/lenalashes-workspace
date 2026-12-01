@@ -20,7 +20,7 @@ Table should contain only working staff information in LenaLashes salon. Loggin 
 | Column | Type | Description |
 |---|---|---|
 | name | STRING | Employee name |
-| role | EMUN | Employee role (admin, employee) |
+| role | ENUM | Employee role (admin, employee) |
 | preferredLanguage | ENUM | Preferred language (engl, fi, ru) |
 | isActive | BOOLEAN | if user is activated by admin |
 
